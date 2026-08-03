@@ -1,0 +1,24 @@
+                                      Coefficient  Std Err        z  P>|z|  Significant?  CI Lower (Coef)  CI Upper (Coef)  Odds Ratio  CI Lower (OR)  CI Upper (OR)
+total_travel_time                          0.0088   0.0007  12.6396 0.0000          True           0.0075           0.0102      1.0089         1.0075         1.0103
+AADT_thousands                             0.0011   0.0005   2.2685 0.0233          True           0.0002           0.0021      1.0011         1.0002         1.0021
+HourRange_12 P.M. - 6 P.M.                 0.0472   0.0262   1.8034 0.0713         False          -0.0041           0.0985      1.0483         0.9959         1.1035
+HourRange_6 P.M. - 12 A.M.                 0.2090   0.0417   5.0170 0.0000          True           0.1273           0.2906      1.2324         1.1358         1.3373
+HourRange_12 A.M. - 6 A.M.                 0.3282   0.0551   5.9572 0.0000          True           0.2202           0.4362      1.3884         1.2463         1.5468
+Holiday_Yes                               -0.0034   0.0398  -0.0859 0.9316         False          -0.0814           0.0746      0.9966         0.9218         1.0774
+DayType_Weekend                            0.1519   0.0241   6.3039 0.0000          True           0.1047           0.1991      1.1641         1.1104         1.2204
+WeatherCondition1_Cloudy                  -0.0312   0.0350  -0.8911 0.3729         False          -0.0999           0.0374      0.9693         0.9049         1.0382
+WeatherCondition1_Rain                    -0.0692   0.0393  -1.7620 0.0781         False          -0.1463           0.0078      0.9331         0.8639         1.0078
+WeatherCondition1_Reduced visibility       0.0089   0.1139   0.0784 0.9375         False          -0.2143           0.2321      1.0090         0.8071         1.2613
+AgeGroupDescription_Underage              -0.6080   0.0492 -12.3453 0.0000          True          -0.7045          -0.5115      0.5445         0.4944         0.5996
+AgeGroupDescription_Youth                 -0.1594   0.0340  -4.6944 0.0000          True          -0.2260          -0.0929      0.8526         0.7977         0.9113
+AgeGroupDescription_Young adult           -0.0817   0.0368  -2.2219 0.0263          True          -0.1537          -0.0096      0.9216         0.8575         0.9904
+AgeGroupDescription_Senior                -0.0546   0.0311  -1.7533 0.0795         False          -0.1155           0.0064      0.9469         0.8909         1.0064
+MannerCollision_Angle                      0.2790   0.0281   9.9247 0.0000          True           0.2239           0.3341      1.3218         1.2509         1.3967
+MannerCollision_Single vehicle             0.4981   0.0336  14.8177 0.0000          True           0.4322           0.5639      1.6455         1.5406         1.7576
+MannerCollision_Sideswipe                 -0.1056   0.0475  -2.2225 0.0263          True          -0.1987          -0.0125      0.8998         0.8198         0.9876
+MannerCollision_Head on                    0.8532   0.0546  15.6240 0.0000          True           0.7462           0.9602      2.3471         2.1089         2.6123
+MannerCollision_Backing                   -0.3840   0.1692  -2.2688 0.0233          True          -0.7157          -0.0523      0.6811         0.4888         0.9491
+PersonType_Passenger                      -0.3259   0.0272 -12.0045 0.0000          True          -0.3792          -0.2727      0.7218         0.6844         0.7613
+PersonType_Pedestrian                      1.2103   0.0659  18.3688 0.0000          True           1.0812           1.3394      3.3545         2.9481         3.8169
+PersonType_Bicyclist                       0.7970   0.0791  10.0699 0.0000          True           0.6418           0.9521      2.2188         1.9000         2.5911
+LightCondition_Nighttime                   0.1303   0.0388   3.3565 0.0008          True           0.0542           0.2063      1.1391         1.0557         1.2292

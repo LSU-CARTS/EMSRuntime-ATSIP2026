@@ -1,0 +1,27 @@
+Model predicting EMS runtimes. Specifically: notification_to_patient
+                    Generalized Linear Model Regression Results                    
+===================================================================================
+Dep. Variable:     notification_to_patient   No. Observations:                34252
+Model:                                 GLM   Df Residuals:                    34241
+Model Family:                        Gamma   Df Model:                           10
+Link Function:                         Log   Scale:                         0.34257
+Method:                               IRLS   Log-Likelihood:            -1.0799e+05
+Date:                     Mon, 03 Aug 2026   Deviance:                       12217.
+Time:                             16:33:53   Pearson chi2:                 1.17e+04
+No. Iterations:                          9   Pseudo R-squ. (CS):             0.1133
+Covariance Type:                 nonrobust                                         
+==================================================================================================================================================================================================
+                                                                                                                                     coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                                          2.3817      0.013    183.997      0.000       2.356       2.407
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]                                                                               0.5164      0.025     20.618      0.000       0.467       0.565
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.12 P.M. - 6 P.M.]                                                         -0.0818      0.014     -5.910      0.000      -0.109      -0.055
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 A.M. - 12 P.M.]                                                         -0.0657      0.014     -4.545      0.000      -0.094      -0.037
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 P.M. - 12 A.M.]                                                         -0.0536      0.014     -3.703      0.000      -0.082      -0.025
+C(SingleVehicle, Treatment(reference='no_sv'))[T.sv]                                                                               0.0385      0.009      4.382      0.000       0.021       0.056
+C(NonMotorist, Treatment(reference='no_nm'))[T.nm]                                                                                -0.2264      0.016    -14.196      0.000      -0.258      -0.195
+C(Extrication, Treatment(reference='no_ex'))[T.ex]                                                                                 0.0326      0.018      1.794      0.073      -0.003       0.068
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.12 P.M. - 6 P.M.]    -0.0479      0.028     -1.697      0.090      -0.103       0.007
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 A.M. - 12 P.M.]    -0.0740      0.030     -2.485      0.013      -0.132      -0.016
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 P.M. - 12 A.M.]    -0.0691      0.030     -2.301      0.021      -0.128      -0.010
+==================================================================================================================================================================================================

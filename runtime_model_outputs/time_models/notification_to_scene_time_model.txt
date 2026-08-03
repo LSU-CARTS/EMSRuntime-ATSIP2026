@@ -1,0 +1,27 @@
+Model predicting EMS runtimes. Specifically: notification_to_scene
+                   Generalized Linear Model Regression Results                   
+=================================================================================
+Dep. Variable:     notification_to_scene   No. Observations:                34252
+Model:                               GLM   Df Residuals:                    34241
+Model Family:                      Gamma   Df Model:                           10
+Link Function:                       Log   Scale:                         0.38751
+Method:                             IRLS   Log-Likelihood:            -1.0562e+05
+Date:                   Mon, 03 Aug 2026   Deviance:                       15697.
+Time:                           16:33:50   Pearson chi2:                 1.33e+04
+No. Iterations:                        9   Pseudo R-squ. (CS):             0.1219
+Covariance Type:               nonrobust                                         
+==================================================================================================================================================================================================
+                                                                                                                                     coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                                          2.1953      0.014    159.462      0.000       2.168       2.222
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]                                                                               0.5771      0.027     21.664      0.000       0.525       0.629
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.12 P.M. - 6 P.M.]                                                         -0.0521      0.015     -3.544      0.000      -0.081      -0.023
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 A.M. - 12 P.M.]                                                         -0.0428      0.015     -2.783      0.005      -0.073      -0.013
+C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 P.M. - 12 A.M.]                                                         -0.0470      0.015     -3.057      0.002      -0.077      -0.017
+C(SingleVehicle, Treatment(reference='no_sv'))[T.sv]                                                                               0.0589      0.009      6.299      0.000       0.041       0.077
+C(NonMotorist, Treatment(reference='no_nm'))[T.nm]                                                                                -0.2248      0.017    -13.251      0.000      -0.258      -0.192
+C(Extrication, Treatment(reference='no_ex'))[T.ex]                                                                                -0.0245      0.019     -1.266      0.206      -0.062       0.013
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.12 P.M. - 6 P.M.]    -0.0593      0.030     -1.976      0.048      -0.118      -0.000
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 A.M. - 12 P.M.]    -0.0837      0.032     -2.645      0.008      -0.146      -0.022
+C(RuralUrban, Treatment(reference='URBAN'))[T.RURAL]:C(HourRange, Treatment(reference='12 A.M. - 6 A.M.'))[T.6 P.M. - 12 A.M.]    -0.0776      0.032     -2.429      0.015      -0.140      -0.015
+==================================================================================================================================================================================================
